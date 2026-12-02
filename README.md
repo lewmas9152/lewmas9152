@@ -18,7 +18,7 @@
 - 💬 Ask me about **react,HTML,CSS**
 
 - 📫 How to reach me **smnjuguna22@gmail.com**
-- My portfolio **https://lewmas9152.github.io/portfolio/**
+- My portfolio **https://portfolio-one-tau-gpnbeozc9l.vercel.app/**
 
 - ⚡ Fun fact **I love politics**
 
